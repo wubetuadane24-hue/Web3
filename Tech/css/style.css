@@ -1,0 +1,504 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --bg-color: #131313;
+  --second-bg-color: #1c1c1c;
+  --text-color: #ffffff;
+  --main-color: #00ffee;
+}
+
+html {
+  font-size: 70%;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 4rem 12%;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 3rem;
+  color: var(--text-color);
+  font-weight: 700;
+  transition: 0.8s ease;
+}
+
+.logo span {
+  color: var(--main-color);
+  text-shadow: 0 0 30px var(--main-color);
+}
+
+.navbar a {
+  font-size: 2rem;
+  color: var(--text-color);
+  margin-left: 4rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: var(--main-color);
+  border-bottom: 2px solid var(--main-color);
+}
+
+#menu-icon {
+  font-size: 3.6rem;
+  color: var(--main-color);
+  display: none;
+  cursor: pointer;
+}
+section {
+  min-height: 100vh;
+  padding: 10rem 12%;
+}
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.home-content {
+  max-width: 600px;
+}
+
+.home-content h1 {
+  font-size: 6rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  color: rgba(0, 0, 255, 0.909);
+}
+
+.home-content h3 {
+  font-size: 3rem;
+  margin-top: 1rem;
+  color: var(--main-color);
+}
+
+.home-content p {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  margin-top: 1rem;
+}
+
+.home-img img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  box-shadow: 0 0 25px var(--main-color);
+  transition: 0.5s ease-in-out;
+}
+
+.home-img img:hover {
+  box-shadow: 0 0 50px var(--main-color);
+}
+.social-icons a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  border: 2px solid var(--main-color);
+  border-radius: 50%;
+  color: var(--main-color);
+  font-size: 2.9rem;
+  margin: 2rem 1rem 0 0;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: var(--main-color);
+  color: #000;
+  transform: scale(1.2);
+  box-shadow: 0 0 25px var(--main-color);
+}
+.btn {
+  display: inline-block;
+  padding: 1rem 2.8rem;
+  background: var(--main-color);
+  box-shadow: 0 0 25px var(--main-color);
+  border-radius: 4rem;
+  font-size: 1.6rem;
+  color: #000;
+  font-weight: 600;
+  margin-top: 2rem;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-group {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn-group a:nth-of-type(2) {
+  background: transparent;
+  color: var(--main-color);
+  border: 2px solid var(--main-color);
+}
+
+.btn-group a:nth-of-type(2):hover {
+  background: var(--main-color);
+  color: #000;
+}
+.text-animation {
+  font-size: 3.4rem;
+  font-weight: 600;
+  min-width: 280px;
+}
+
+.text-animation span {
+  position: relative;
+}
+
+.text-animation span::before {
+  content: "Web Developer";
+  color: var(--main-color);
+  animation: words 20s infinite;
+}
+
+.text-animation span::after {
+  content: "";
+  background-color: var(--bg-color);
+  position: absolute;
+  width: calc(100% + 8px);
+  height: 100%;
+  border-left: 3px solid var(--main-color);
+  right: -8px;
+  animation: cursor 0.6s infinite, typing 20s steps(14) infinite;
+}
+
+@keyframes cursor {
+  to {
+    border-left: 3px solid transparent;
+  }
+}
+
+@keyframes words {
+  0%, 20% {
+    content: "Frontend Designer";
+  }
+  21%, 40% {
+    content: "Web Designer";
+  }
+  41%, 60% {
+    content: "Web Developer";
+  }
+  61%, 80% {
+    content: "Software Tester";
+  }
+  81%, 100% {
+    content: "UI/UX Specialist";
+  }
+}
+
+@keyframes typing {
+  10%, 15%, 30%, 35%, 50%, 55%, 70%, 75%, 90%, 95% {
+    width: 0;
+  }
+  5%, 20%, 25%, 40%, 60%, 65%, 80%, 85% {
+    width: calc(100% + 8px);
+  }
+}
+.education {
+  background: var(--second-bg-color);
+  padding: 100px 15px;
+}
+
+.education h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+.timeline-items {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+}
+
+.timeline-items::before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: var(--main-color);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  width: 100%;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+  text-align: right;
+  padding-right: calc(50% + 30px);
+}
+
+.timeline-item:nth-child(even) {
+  padding-left: calc(50% + 30px);
+}
+
+.timeline-dot {
+  height: 15px;
+  width: 15px;
+  background: var(--main-color);
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  top: 5px;
+  transform: translateX(-50%);
+  box-shadow: 0 0 25px var(--main-color);
+}
+
+.timeline-date {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 6px 0 15px;
+}
+
+.timeline-content {
+  background: var(--bg-color);
+  border: 2px solid var(--main-color);
+  padding: 30px 50px;
+  border-radius: 2rem;
+  transition: 0.3s;
+}
+
+.timeline-content:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px var(--main-color);
+}
+
+.timeline-content h3 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--main-color);
+}
+
+.timeline-content p {
+  font-size: 1.5rem;
+  color: #ccc;
+}
+.services {
+  background: var(--bg-color);
+  text-align: center;
+  padding: 100px 15px;
+}
+
+.services h2 {
+  font-size: 4rem;
+  margin-bottom: 5rem;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.service-box {
+  background: var(--second-bg-color);
+  border: 2px solid var(--main-color);
+  padding: 3rem;
+  width: 300px;
+  border-radius: 2rem;
+  transition: 0.3s;
+}
+
+.service-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px var(--main-color);
+}
+
+.service-box i {
+  font-size: 5rem;
+  color: var(--main-color);
+  margin-bottom: 2rem;
+}
+
+.service-box h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--main-color);
+}
+
+.service-box p {
+  font-size: 1.5rem;
+  color: #ccc;
+}
+.testimonials {
+  background: var(--second-bg-color);
+  padding: 100px 15px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 4rem;
+  margin-bottom: 5rem;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.testimonial-box {
+  background: var(--bg-color);
+  border: 2px solid var(--main-color);
+  border-radius: 2rem;
+  width: 300px;
+  padding: 3rem;
+  transition: 0.3s;
+}
+
+.testimonial-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px var(--main-color);
+}
+
+.testimonial-box img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid var(--main-color);
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-box h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--main-color);
+}
+
+.testimonial-box p {
+  font-size: 1.4rem;
+  color: #ccc;
+}
+.contact {
+  background: var(--bg-color);
+  text-align: center;
+  padding: 100px 15px;
+}
+
+.contact h2 {
+  font-size: 4rem;
+  margin-bottom: 3rem;
+}
+
+.contact form {
+  max-width: 700px;
+  margin: auto;
+}
+
+.input-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.input-box input,
+textarea {
+  width: 100%;
+  padding: 1.5rem;
+  background: var(--second-bg-color);
+  border: 2px solid var(--main-color);
+  border-radius: 1rem;
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 1rem;
+  resize: none;
+}
+
+textarea {
+  min-height: 150px;
+}
+
+input[type="submit"] {
+  cursor: pointer;
+}
+@media (max-width: 991px) {
+  .header {
+    padding: 2rem 5%;
+  }
+
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: rgba(0, 0, 0, 0.8);
+    width: 200px;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .navbar a {
+    margin: 1rem 0;
+  }
+}
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 30px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff0000; /* YouTube red color */
+  transform: scale(1.2);
+}

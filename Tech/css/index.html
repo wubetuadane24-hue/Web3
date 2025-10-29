@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wubetu Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#Home" class="logo"><span>Wubetu</span></a>
+    <i class="bx bx-menu" id="menu-icon"></i>
+
+    <nav class="navbar">
+      <a href="#Home">Home</a>
+      <a href="#Education">Education</a>
+      <a href="#Services">Services</a>
+      <a href="#Testimonials">Testimonials</a>
+      <a href="#Contact">Contact</a>
+    </nav>
+  </header>
+  <section class="home" id="Home">
+    <div class="home-content">
+      <h1>I a m <span>Wub</span></h1>
+      <h3 class="text-animation">Hi, I'm a <span></span></h3>
+      <p>
+        I'm a passionate web developer skilled in building responsive, modern websites.
+        I enjoy transforming ideas into reality using clean and efficient code.
+      </p>
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/wubetu" target="_blank" class="social-btn"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://github.com/wubetu" target="_blank" title="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="https://twitter.com/wubetu" target="_blank" title="Twitter"><i class="bx bxl-twitter"></i></a>
+        <a href="https://www.youtube.com/@Wubetu_g5w"><i class="bx bxl-youtube"></i></a>
+        <a href="https://t.me/wubetu" target="_blank" class="social-btn"><i class="bx bxl-telegram"></i></a>
+      </div>
+
+      <div class="btn-group">
+        <a href="#" class="btn">Hire Me</a>
+        <a href="#contact" class="btn">Contact</a>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <img src="web2.jpg" alt="Profile photo of Wubetu" />
+    </div>
+  </section>
+  <section class="education" id="Education">
+    <h2 class="heading">Education</h2>
+
+    <div class="timeline-items">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2015</div>
+        <div class="timeline-content">
+          <h3>High School</h3>
+          <p>Completed secondary education with strong focus on computer studies and mathematics.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2016 - 2020</div>
+        <div class="timeline-content">
+          <h3>University</h3>
+          <p>Graduated with a Bachelor’s Degree in Information Technology with excellent performance.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2020 - 2021</div>
+        <div class="timeline-content">
+          <h3>Internship</h3>
+          <p>Worked as a web development intern, developing front-end and backend applications.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2022 - Present</div>
+        <div class="timeline-content">
+          <h3>Full-Time Developer</h3>
+          <p>Currently working as a software and web developer building dynamic responsive websites.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="services" id="Services">
+    <h2 class="heading">My Services</h2>
+    <div class="service-container">
+      <div class="service-box">
+        <i class="bx bx-code-alt"></i>
+        <h3>Web Development</h3>
+        <p>I design and build fast, responsive websites with modern UI/UX principles.</p>
+      </div>
+
+      <div class="service-box">
+        <i class="bx bx-mobile-alt"></i>
+        <h3>Mobile App Design</h3>
+        <p>Develop creative mobile app interfaces that are user-friendly and functional.</p>
+      </div>
+
+      <div class="service-box">
+        <i class="bx bx-paint"></i>
+        <h3>Graphic Design</h3>
+        <p>Create attractive branding designs, posters, and logos that stand out.</p>
+      </div>
+    </div>
+  </section>
+  <section class="testimonials" id="Testimonials">
+    <h2 class="heading">Testimonials</h2>
+    <div class="testimonial-container">
+      <div class="testimonial-box">
+        <img src="wub.jpg" alt="Wubetu">
+        <h3>John Doe</h3>
+        <p>"Wubetu built our business website quickly and professionally. The result was amazing!"</p>
+      </div>
+
+      <div class="testimonial-box">
+        <img src="selam.jpg" alt="Wubetu">
+        <h3>Sarah Lee</h3>
+        <p>"Highly recommended developer! Excellent communication and top-quality design."</p>
+      </div>
+
+      <div class="testimonial-box">
+        <img src="web3.jpg" alt="Wubetu">
+        <h3>Michael Smith</h3>
+        <p>"Creative, fast, and reliable. I’ll definitely hire Wubetu again for future projects."</p>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="Contact">
+    <h2 class="heading">Contact Me</h2>
+
+    <form id="contactForm">
+      <div class="input-box">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="email" id="email" placeholder="email Addres" required />
+      </div>
+
+      <div class="input-box">
+        <input type="text" id="subject" placeholder="Subject" required />
+        <input type="text" id="course" placeholder="Course Code" required />
+      </div>
+
+      <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+
+      <input type="submit" value="Send Message" class="btn" />
+    </form>
+
+    <p id="formMessage" style="margin-top: 15px; color: #66fcf1;"></p>
+  </section>
+
+  <script>
+    let menuIcon = document.querySelector("#menu-icon");
+    let navbar = document.querySelector(".navbar");
+
+    menuIcon.onclick = () => {
+      navbar.classList.toggle("active");
+    };
+    document.querySelectorAll('.navbar a').forEach(link => {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+        navbar.classList.remove('active');
+      });
+    });
+    window.addEventListener("scroll", () => {
+      const header = document.querySelector(".header");
+      header.classList.toggle("scrolled", window.scrollY > 50);
+    });
+
+    const form = document.getElementById("contactForm");
+    const formMessage = document.getElementById("formMessage");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const subject = document.getElementById("subject").value.trim();
+      const course = document.getElementById("course").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !subject || !course || !message) {
+        formMessage.textContent = "⚠️ Please fill in all fields.";
+        formMessage.style.color = "orange";
+        return;
+      }
+
+     
+      formMessage.textContent = "✅ Message sent successfully!";
+      formMessage.style.color = "#66fcf1";
+
+      // Clear form
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
